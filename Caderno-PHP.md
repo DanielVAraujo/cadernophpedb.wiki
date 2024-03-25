@@ -10,4 +10,4 @@ Atividade 2 - Como Fazer um "Olá Mundo" em php
 
 5. Agora, para fazer uma tag em php, digite <?php
 
-6. E, para se fazer um comando ECHO, escreva Echo"Ola Mundo" em baixo da tag php, agora em baixo da sua frase, colo ?>
+6. E, para se fazer um comando ECHO, escreva Echo"Ola Mundo" em baixo da tag php, agora em baixo da sua frase, coloque ?>
