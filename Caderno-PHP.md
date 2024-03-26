@@ -11,3 +11,21 @@ Atividade 2 - Como Fazer um "Olá Mundo" em php
 5. Agora, para fazer uma tag em php, digite <?php
 
 6. E, para se fazer um comando ECHO, escreva Echo"Ola Mundo" em baixo da tag php, agora em baixo da sua frase, coloque ?>
+
+7.Agora, para criar uma conexão entre o banco de dados mysql e uma página php, crie as variáveis com $, assim: 
+$servidor = "localhost";
+$usuario = "escola";
+$senha = "123";
+$nomedb = "escola";
+
+8. e para testar se essa conexão dará certo, faça isso:
+$conn = new mysqli ($servidor, $usuario, $senha, $nomedb);
+
+     if ($conn->connect_error){
+
+        die("Conexao Falhou:" . $conn->connect_error);
+    }
+     
+     echo "Conectado ao Banco de Dados" . "<br>";
+
+9.E pra finalizar, coloque a tag ?> para fechar a tag do php
