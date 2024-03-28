@@ -37,4 +37,19 @@ $conn = new mysqli ($servidor, $usuario, $senha, $nomedb);
 Tutorial 3
 
 1.Primeiro, inicie a conexão como no tutorial 2
-2.
+2.Vá até o VsCode e abaixo da conexão, coloque esses códigos:
+
+$sql = "SELECT * FROM agenda";
+$result = $conn->query($sql);
+
+if ($result->num_rows > 0) {
+  // output data of each row
+  while($row = $result->fetch_assoc()) {
+    echo "id: " . $row["id"]. " - Name: " . $row["nome"]. " " . $row["sobrenome"]. "<br>";
+  }
+} else {
+  echo "0 results";
+}
+$conn->close();
+?>
+3.E Assim, teste no "localhost"
