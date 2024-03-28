@@ -1,5 +1,7 @@
 Atividade 2 - Como Fazer um "Olá Mundo" em php
 
+Tutorial 2 
+
 1. Primeiro, para baixar o XAMPP, precisamos entrar no site https://www.apachefriends.org/pt_br/index.html e clique em "Baixar" no canto superior esquerdo.
 
 2. Para executar o Apache e o MySQL, abra o XAMPP e o configure, logo em seguida clique em "Start" que fica o Apache e o MySQL
@@ -12,13 +14,15 @@ Atividade 2 - Como Fazer um "Olá Mundo" em php
 
 6. E, para se fazer um comando ECHO, escreva Echo"Ola Mundo" em baixo da tag php, agora em baixo da sua frase, coloque ?>
 
-7.Agora, para criar uma conexão entre o banco de dados mysql e uma página php, crie as variáveis com $, assim: 
+Tutorial 2
+
+1.Agora, para criar uma conexão entre o banco de dados mysql e uma página php, crie as variáveis com $, assim: 
 $servidor = "localhost";
 $usuario = "escola";
 $senha = "123";
 $nomedb = "escola";
 
-8. e para testar se essa conexão dará certo, faça isso:
+2. e para testar se essa conexão dará certo, faça isso:
 $conn = new mysqli ($servidor, $usuario, $senha, $nomedb);
 
      if ($conn->connect_error){
@@ -28,4 +32,9 @@ $conn = new mysqli ($servidor, $usuario, $senha, $nomedb);
      
      echo "Conectado ao Banco de Dados" . "<br>";
 
-9.E pra finalizar, coloque a tag ?> para fechar a tag do php
+3.E pra finalizar, coloque a tag ?> para fechar a tag do php
+
+Tutorial 3
+
+1.Primeiro, inicie a conexão como no tutorial 2
+2.
