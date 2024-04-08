@@ -52,4 +52,14 @@ if ($result->num_rows > 0) {
 }
 $conn->close();
 ?>
+
 3.E Assim, teste no "localhost"
+
+Atividade 12 - Tutorial 4: Crie um Banco de Dados
+
+1.Para o começo do tutorial, tenha instalado no computador o "XAMPP"
+2.Assim, acesse o site http://localhost/dashboard/
+3.Vá na opção "phpMyAdmin"
+4.Depois, clique em "Novo" e depois clique em "Executar"
+5.Configure o seu banco de dados da forma que quiser
+
